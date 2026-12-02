@@ -1,0 +1,32 @@
+{
+  "voice": "am_michael",
+  "fps": 30,
+  "lines": [
+    {"id": "hook-1", "frame": 0, "text": "Most agencies ship a feature and call it done."},
+    {"id": "hook-2", "frame": 94, "text": "Done isn't the same as good."},
+    {"id": "problem-1", "frame": 161, "text": "Founders want speed."},
+    {"id": "problem-2", "frame": 199, "text": "Product leads want quality."},
+    {"id": "problem-3", "frame": 246, "text": "Everyone wants it shipped."},
+    {"id": "problem-4", "frame": 307, "text": "Then the rewrites start."},
+    {"id": "problem-5", "frame": 401, "text": "And every release gets slower than the last."},
+    {"id": "authority-1", "frame": 494, "text": "We're Quillstone."},
+    {"id": "authority-2", "frame": 537, "text": "A product studio, building for web and mobile."},
+    {"id": "authority-3", "frame": 658, "text": "Seven years."},
+    {"id": "authority-4", "frame": 713, "text": "Forty products shipped."},
+    {"id": "authority-5", "frame": 775, "text": "Clients in the UK, New Zealand and the Nordics."},
+    {"id": "proof-1", "frame": 880, "text": "We've built streaming tools for media teams,"},
+    {"id": "proof-2", "frame": 967, "text": "health dashboards that clinicians actually use,"},
+    {"id": "proof-3", "frame": 1069, "text": "and finance systems that close the books."},
+    {"id": "proof-4", "frame": 1146, "text": "Real products, used by real people."},
+    {"id": "proof-5", "frame": 1221, "text": "Shipped in weeks, not months."},
+    {"id": "diff-1", "frame": 1317, "text": "It's not the tools. It's the approach."},
+    {"id": "diff-2", "frame": 1396, "text": "Here's how."},
+    {"id": "diff-3", "frame": 1454, "text": "We design the architecture before writing any code."},
+    {"id": "diff-4", "frame": 1564, "text": "We work inside your team, as one team."},
+    {"id": "diff-5", "frame": 1659, "text": "We ask the hard questions early."},
+    {"id": "diff-6", "frame": 1788, "text": "We build AI into every layer."},
+    {"id": "diff-7", "frame": 1882, "text": "So you move fast, without cutting corners."},
+    {"id": "cta-1", "frame": 1977, "text": "Got something to build?"},
+    {"id": "cta-2", "frame": 2047, "text": "Let's build it."}
+  ]
+}
